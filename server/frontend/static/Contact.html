@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | Best Cars Dealerships</title>
+
+  <!-- Style sheets -->
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/bootstrap.min.css">
+
+  <style>
+    body {
+      background-color: #f4f7f9;
+    }
+    .banner {
+      padding: 2.5rem 2rem 1.5rem 2rem;
+      text-align: center;
+      background: linear-gradient(135deg, #e0f7fa, #ffffff);
+      border-bottom: 1px solid #dfe6e9;
+    }
+    .banner h1 {
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+    .banner p {
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      color: #444;
+    }
+    .info-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      padding: 2rem 2rem 0 2rem;
+    }
+    .info-box {
+      width: 260px;
+      padding: 1.25rem;
+      text-align: center;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.10);
+    }
+    .info-box .icon {
+      font-size: 2rem;
+      margin-bottom: 0.4rem;
+    }
+    .info-box h4 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #00838f;
+      margin-bottom: 0.5rem;
+    }
+    .info-box p {
+      margin-bottom: 0.2rem;
+      color: #333;
+    }
+    .section-title {
+      text-align: center;
+      font-weight: 700;
+      margin-top: 2rem;
+    }
+    .team-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      padding: 1.5rem 2rem 2.5rem 2rem;
+    }
+    .contact-card {
+      width: 280px;
+      border: none;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+      transition: transform 0.2s ease;
+    }
+    .contact-card:hover {
+      transform: translateY(-6px);
+    }
+    .contact-card img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+    }
+    .contact-card .title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 0.2rem;
+    }
+    .contact-card .role {
+      color: #00838f;
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+    }
+    .contact-card p {
+      margin-bottom: 0.2rem;
+    }
+    .hours {
+      width: 85%;
+      margin: 0 auto 2rem auto;
+      padding: 1rem 1.5rem;
+      text-align: center;
+      background: #e0f7fa;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation bar -->
+  <nav class="navbar navbar-expand-lg navbar-light" style="background-color:darkturquoise; height: 1in;">
+    <div class="container-fluid">
+      <h2 style="padding-right: 5%;">Dealerships</h2>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarText">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" style="font-size: larger;" href="/">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" style="font-size: larger;" href="/about">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" style="font-size: larger;" aria-current="page" href="/contact">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contact card -->
+  <div class="card" style="width: 85%; margin: auto; margin-top: 3%; margin-bottom: 3%; border-radius: 12px; overflow: hidden;">
+    <div class="banner" name="contact-header">
+      <h1>Contact Us</h1>
+      <p>
+        Have a question about a vehicle, financing or a service booking? Our team
+        is happy to help. Reach us by phone, email or visit our head office.
+      </p>
+    </div>
+
+    <!-- General contact details -->
+    <div class="info-section">
+      <div class="info-box">
+        <div class="icon">&#128205;</div>
+        <h4>Head Office</h4>
+        <p>1250 SW Wanamaker Road</p>
+        <p>Topeka, Kansas 66604</p>
+        <p>United States</p>
+      </div>
+
+      <div class="info-box">
+        <div class="icon">&#128222;</div>
+        <h4>Phone</h4>
+        <p>Sales: +1 (785) 555-0142</p>
+        <p>Service: +1 (785) 555-0178</p>
+        <p>Fax: +1 (785) 555-0199</p>
+      </div>
+
+      <div class="info-box">
+        <div class="icon">&#9993;</div>
+        <h4>Email</h4>
+        <p>info@bestcars.com</p>
+        <p>sales@bestcars.com</p>
+        <p>support@bestcars.com</p>
+      </div>
+    </div>
+
+    <!-- Department contacts with photos -->
+    <h2 class="section-title">Talk to Our Team</h2>
+    <div class="team-section">
+      <div class="card contact-card">
+        <img class="card-img-top" src="/static/person2.jpg" alt="Portrait of Sarah Mitchell">
+        <div class="card-body">
+          <p class="title">Sarah Mitchell</p>
+          <p class="role">Sales Enquiries</p>
+          <p>sarah.mitchell@bestcars.com</p>
+          <p>+1 (785) 555-0142</p>
+        </div>
+      </div>
+
+      <div class="card contact-card">
+        <img class="card-img-top" src="/static/person3.jpg" alt="Portrait of David Ramirez">
+        <div class="card-body">
+          <p class="title">David Ramirez</p>
+          <p class="role">Customer Support</p>
+          <p>david.ramirez@bestcars.com</p>
+          <p>+1 (785) 555-0178</p>
+        </div>
+      </div>
+
+      <div class="card contact-card">
+        <img class="card-img-top" src="/static/person1.jpg" alt="Portrait of Michael Turner">
+        <div class="card-body">
+          <p class="title">Michael Turner</p>
+          <p class="role">General Management</p>
+          <p>michael.turner@bestcars.com</p>
+          <p>+1 (785) 555-0100</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Opening hours -->
+    <div class="hours">
+      <h4>Opening Hours</h4>
+      <p class="mb-0">Monday - Friday: 9:00 AM - 7:00 PM &nbsp;|&nbsp; Saturday: 10:00 AM - 5:00 PM &nbsp;|&nbsp; Sunday: Closed</p>
+    </div>
+  </div>
+
+  <script src="/static/bootstrap.bundle.min.js"></script>
+</body>
+</html>
