@@ -24,3 +24,22 @@ def login_user(request):
 def logout_request(request):
     logout(request)
     return JsonResponse({"userName": ""})
+
+
+@csrf_exempt
+def registration(request):
+    data = json.loads(request.body)
+    username = data['userName']
+
+    if User.objects.filter(username=username).exists():
+        return JsonResponse(
+            {"userName": username, "error": "Already Registered"})
+
+    user = User.objects.create_user(
+        username=username,
+        password=data['password'],
+        first_name=data['firstName'],
+        last_name=data['lastName'],
+        email=data['email'])
+    login(request, user)
+    return JsonResponse({"userName": username, "status": "Authenticated"})
